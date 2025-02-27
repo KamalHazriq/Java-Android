@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_notification"
+        android:icon="@drawable/twotone_notification_important_24"
+        android:title="Notification"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_sync"
+        android:icon="@drawable/twotone_sync_alt_24"
+        android:title="Sync"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_setting"
+        android:icon="@drawable/twotone_app_settings_alt_24"
+        android:title="Setting"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_email"
+        android:icon="@drawable/twotone_markunread_24"
+        android:title="Email"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_location"
+        android:icon="@drawable/twotone_place_24"
+        android:title="Location"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_call"
+        android:icon="@drawable/twotone_phone_enabled_24"
+        android:title="Call"
+        app:showAsAction="ifRoom" />
+</menu>
