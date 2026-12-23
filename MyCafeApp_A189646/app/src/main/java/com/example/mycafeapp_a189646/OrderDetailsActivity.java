@@ -98,7 +98,11 @@ public class OrderDetailsActivity extends AppCompatActivity implements View.OnCl
                 Intent ytIntent = new Intent(Intent.ACTION_VIEW, ytpage);
                 ytIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
                 ytIntent.setPackage("com.google.android.youtube");
-                startActivity(ytIntent);
+                if(ytIntent.resolveActivity(getPackageManager()) != null) {
+                    startActivity(ytIntent);
+                } else {
+                    Toast.makeText(OrderDetailsActivity.this,"Sorry, no app can handle this action and data", Toast.LENGTH_SHORT).show();
+                }
                 
                 break;
 
